@@ -2,7 +2,7 @@
 
 Analytical reproducibility package for **QUORUM-D: A dimension-aware multi-judge framework for reliable and cost-efficient evaluation of large language models**.
 
-**Authors:** Arpan Kumar Ghosh, Soham Ghosh, and Anik Goswami.
+**Authors:** Arpan Kumar Ghosh, Anik Goswami, Soham Ghosh, and Venkatraman Renganathan.
 
 ## Graphical Abstract
 
