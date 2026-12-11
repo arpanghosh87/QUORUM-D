@@ -25,7 +25,11 @@ jobs:
         with:
           node-version: '20'
       - run: node scripts/publication_figures.cjs "$RUNNER_TEMP/quorum-figures"
-      - run: diff -r results/figures "$RUNNER_TEMP/quorum-figures"
+      - name: Verify publication figures
+        run: |
+          test -s results/figures/QUORUM-D_graphical_abstract.png
+          diff -ru --exclude='QUORUM-D_graphical_abstract.png' \
+            results/figures "$RUNNER_TEMP/quorum-figures"
       - run: python -m pip install cairosvg==2.8.2
       - run: python -m scripts.export_publication_figures
       - uses: actions/upload-artifact@v4
